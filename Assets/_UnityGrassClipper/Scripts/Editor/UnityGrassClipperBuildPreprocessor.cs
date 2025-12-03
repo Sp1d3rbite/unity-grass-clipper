@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
-public class UnityGrassClipperBuildPreprocesssor : IPreprocessBuildWithReport
+public class UnityGrassClipperBuildPreprocessor : IPreprocessBuildWithReport
 {
     private const string replacementShaderName = "Hidden/TerrainEngine/Details/UniversalPipeline/BillboardWavingDoublePass_Clipped";
 
